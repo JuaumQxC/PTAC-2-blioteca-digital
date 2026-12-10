@@ -1,9 +1,10 @@
+// EventBus.js
 export function criarEventBus(){
     const observadores = {}
 
     return {
         subscribe(evento, callback){
-            if (observadores[evento])
+            if (!observadores[evento])
             observadores[evento] = [];
             observadores[evento].push(callback);
         },

@@ -5,10 +5,14 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import Header from './components/Header'
 
+import { eventBus } from './lib/eventBus'
+
 function App() {
+  const [emprestimos, setEmpresitmos] = useState([])
+  
   return (
     <>
-    <Header></Header>
+    <Header emprestimosTotal={emprestimos.length}></Header>
     </>
   );
 }
