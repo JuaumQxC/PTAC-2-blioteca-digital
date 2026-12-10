@@ -10,7 +10,7 @@ export const livros = [
     
     {
         id: 2,
-        titulo: "Astro Boy",
+        titulo: "Astro Boy Vol. 1",
         autor: "Osama Tezuka",
         genero: "ficção ciêntífica",
         paginas: "424",

@@ -20,6 +20,7 @@ function App() {
     <Header emprestimosTotal={emprestimos.length}></Header>
     <main>
       <FilterBar generos={generos} buscaLivro={buscaLivro} setBuscaLivro={setBuscaLivro}></FilterBar>
+      <BookGrid livros={livros}></BookGrid>
     </main>
     </>
   );
