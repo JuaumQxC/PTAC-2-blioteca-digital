@@ -17,4 +17,4 @@ export const livros = [
         disponivel: true
     },
 ]
-export const generos = ["shonen", "ficção científica", "horror", "mistério", "seinen"]
+export const generos = ["todos", "shonen", "ficção científica", "horror", "mistério", "seinen"]

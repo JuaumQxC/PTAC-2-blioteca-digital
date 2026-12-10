@@ -4,7 +4,7 @@ import { useState } from "react";
 export default function Header({emprestimosTotal}) {
   
   return (
-    <header className="flex flex-wrap sm:justify-between sm:gap-4 items-center justify-between p-4 bg-blue-800 text-gray-300 font-mono border-b">
+    <header className="flex flex-wrap sm:justify-between sm:gap-4 items-center justify-between p-4 bg-blue-800 text-gray-300 font-mono">
         <div className="">
             <button>ver atividade</button>
         </div>

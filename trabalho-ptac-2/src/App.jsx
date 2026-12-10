@@ -12,12 +12,14 @@ import { livros, generos } from './data/livros'
 
 function App() {
   const [emprestimos, setEmpresitmos] = useState([])
-  
+  const [buscaLivro, setBuscaLivro] = useState("todos")
+
+
   return (
     <>
     <Header emprestimosTotal={emprestimos.length}></Header>
     <main>
-
+      <FilterBar generos={generos} buscaLivro={buscaLivro} setBuscaLivro={setBuscaLivro}></FilterBar>
     </main>
     </>
   );
