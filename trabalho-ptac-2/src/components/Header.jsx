@@ -12,7 +12,6 @@ export default function Header({emprestimosTotal}) {
           <h1 className="text-2xl text-center">BIBLIOTECA DIGITAL</h1>
           <span className="text-sm hidden sm:inline">Seja muito bem vindo!</span>
         </div>
-
         <span className="bg-blue-700 rounded p-2">{emprestimosTotal === 0 ? `empréstimos: nenhum` : `emprestimos: ${emprestimosTotal}`}</span>
     </header>
   );

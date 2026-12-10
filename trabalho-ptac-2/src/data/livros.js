@@ -1,19 +1,19 @@
 export const livros = [
     {
         id: 1,
-        titulo: "Mato Seihei no Slave Vol. 2",
-        autor: "takahiro",
-        genero: "shonen",
-        paginas: "194",
+        titulo: "Mushishi Vol. 2",
+        autor: "Yuki Urushibara",
+        genero: "slice of life",
+        paginas: "480",
         disponivel: true
     },
     
     {
         id: 2,
-        titulo: "Saint Seiya Vol. 10",
-        autor: "Masami Kurumada",
-        genero: "shonen",
-        paginas: "264",
+        titulo: "Astro Boy",
+        autor: "Osama Tezuka",
+        genero: "ficção ciêntífica",
+        paginas: "424",
         disponivel: true
     },
 ]
