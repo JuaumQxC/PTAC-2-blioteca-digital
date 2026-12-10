@@ -14,13 +14,14 @@ function App() {
   const [emprestimos, setEmpresitmos] = useState([])
   const [buscaLivro, setBuscaLivro] = useState("todos")
 
+  const livroGenero = buscaLivro === "todos" ? livros : livros.filter((L) => L.genero == buscaLivro)
 
   return (
     <>
     <Header emprestimosTotal={emprestimos.length}></Header>
     <main>
       <FilterBar generos={generos} buscaLivro={buscaLivro} setBuscaLivro={setBuscaLivro}></FilterBar>
-      <BookGrid livros={livros}></BookGrid>
+      <BookGrid livros={livroGenero}></BookGrid>
     </main>
     </>
   );

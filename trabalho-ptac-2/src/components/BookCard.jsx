@@ -9,7 +9,7 @@ export default function BookCard ({livro}){
             <div className="flex items-center justify-center p-4">
                 <span>(Foto da capa)</span>
             </div>
-            <div className="flex flex-col border-t-2 p-2 gap-1 border-gray-900">
+            <div className="flex flex-col border-t-2 p-2 gap-1 border-gray-900 font-serif">
                 <h1 className="text-center text-xl">{livro.titulo}</h1>
                 <p><b>autor:</b> {autor}</p>
                 <p><b>gênero:</b> {genero}</p>
