@@ -1,6 +1,6 @@
 import BookCard from "./BookCard";
 
-export default function BookGrid ({livros}){
+export default function BookGrid ({livros, emprestar, emprestimo}){
 
 
     return (
@@ -10,6 +10,8 @@ export default function BookGrid ({livros}){
                     <BookCard
                     key={livro.id}
                     livro={livro}
+                    emprestar={emprestar}
+                    emprestimo={emprestimo.includes(livro)}
                     ></BookCard>
                 )
                 )
