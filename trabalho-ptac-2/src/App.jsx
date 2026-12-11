@@ -6,9 +6,11 @@ import FilterBar from './components/FilterBar'
 import BookGrid from './components/BookGrid'
 import LoanPanel from './components/LoanPanel'
 import ActivityPanel from './components/ActivityPanel'
+import ReservationForm from './components/ReservationForm'
 import Footer from './components/Footer'
 import { eventBus } from './lib/eventBus'
 import { livros, generos } from './data/livros'
+
 
 
 function App() {
@@ -17,7 +19,6 @@ function App() {
   
   const filtragem = livros.filter((L) => L.genero == buscaLivro)
   const livroGenero = buscaLivro === "todos" ? livros : filtragem
-  console.log(livroGenero)
 
   function emprestar(livro){
     const foiEmprestado = emprestimos.includes(livro)
@@ -35,6 +36,7 @@ function App() {
       <FilterBar generos={generos} buscaLivro={buscaLivro} setBuscaLivro={setBuscaLivro}></FilterBar>
       <BookGrid livros={livroGenero} emprestar={emprestar} emprestimo={emprestimos}></BookGrid>
       {livroGenero.length == 0 ? (<h1 className='text-center text-gray-500 text-3xl'>Nenhum livro desse gênero encontrado.</h1>) : false}
+      <Footer></Footer>
     </main>
     </>
   );
